@@ -49,7 +49,7 @@ pnpm start:http
 Endpoint MCP: `http://127.0.0.1:3333/mcp`  
 Health check: `http://127.0.0.1:3333/health`
 
-Para probar desde otro equipo, cambia `HOST=0.0.0.0`, habilita `MCP_API_TOKEN`, coloca el servicio detrás de un proxy TLS (HTTPS) y configura correctamente la validación Host/Origin en el entorno de despliegue. No publiques el puerto directamente en Internet sin autenticación y TLS.
+Para probar desde otro equipo, usa `HOST=0.0.0.0`, habilita `MCP_API_TOKEN` y coloca el servicio detrás de un proxy TLS (HTTPS). En Dokploy, configura el puerto interno del servicio como `3333` y el protocolo del upstream como HTTP; el Dockerfile ya establece `HOST=0.0.0.0` para que el proxy pueda alcanzar el proceso dentro del contenedor. No publiques el puerto directamente en Internet sin autenticación y TLS.
 
 ## Herramientas MCP incluidas
 
